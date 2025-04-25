@@ -501,11 +501,11 @@ Social media platforms can implement Operator Tags to protect user data:
 
 For industry-specific best practices, see:
 
-- [[E-commerce Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Best-Practices#e-commerce)](Best-Practices#e-commerce)
-- [[Healthcare Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Best-Practices#healthcare)](Best-Practices#healthcare)
-- [[Financial Services Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Best-Practices#financial-services)](Best-Practices#financial-services)
-- [[Media Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Best-Practices#media)](Best-Practices#media)
+- [[E-commerce Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Use-Cases/Best-Practices#e-commerce)](Best-Practices#e-commerce)
+- [[Healthcare Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Use-Cases/Best-Practices#healthcare)](Best-Practices#healthcare)
+- [[Financial Services Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Use-Cases/Best-Practices#financial-services)](Best-Practices#financial-services)
+- [[Media Best Practices](https://github.com/subhashnofrills/operatortags/wiki/Use-Cases/Best-Practices#media)](Best-Practices#media)
 
 ## Implementation Patterns
 
-For reusable patterns by use case, see the [[Implementation Guide](https://github.com/subhashnofrills/operatortags/wiki/Implementation-Guide#common-patterns)](Implementation-Guide#common-patterns).
+For reusable patterns by use case, see the [[Implementation Guide](https://github.com/subhashnofrills/operatortags/wiki/Use-Cases/Implementation-Guide#common-patterns)](Implementation-Guide#common-patterns).
